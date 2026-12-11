@@ -16,6 +16,10 @@ _Word-Level Alignments_ © 2026 [Mission Mutual](https://missionmutual.org)
 
 This alignment data is licensed under [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
 
+## Audio
+
+_New Testament_: © 2022 Davar Partners International, Bridge Connectivity Solutions. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.

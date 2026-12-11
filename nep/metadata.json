@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "NepaliUnlockedLiteralBible",
-"date_created": "2026-12-10",
+"date_created": "2026-12-11",
 "language": "nep",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-10T17:34:06.562582"
+"dateCreated": "2026-12-11T10:51:34.235407"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "NepaliUnlockedLiteralBible": {
-"timestamp": "2026-12-10T17:34:06.562582"
+"timestamp": "2026-12-11T10:51:34.235407"
 }
 }
 },
@@ -36591,6 +36591,11 @@
 "shortStatements": [
 {
 "statement": "<p>Nepali Unlocked Literal Bible © 2019 Door43 World Missions Community",
+"mimetype": "text/html",
+"lang": "en"
+},
+{
+"statement": "<p>Audio (New Testament): © 2022 Davar Partners International, Bridge Connectivity Solutions. Licensed under CC BY-SA 4.0.</p>",
 "mimetype": "text/html",
 "lang": "en"
 }
