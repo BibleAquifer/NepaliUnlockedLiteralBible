@@ -4,7 +4,7 @@ This repository (`NepaliUnlockedLiteralBible`) contains an Aquifer Bible resourc
 
 ## License
 
-_Nepali Unlocked Literal Bible_ © 2019 [Door43 World Missions Community](https://door43.org/)
+_Nepali Unlocked Literal Bible_ © 2019 [Door43 Worldwide Missions Community](https://git.door43.org/Door43-Catalog/ne_ulb/releases/tag/v12.1)
 
 This resource is licensed under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
 
